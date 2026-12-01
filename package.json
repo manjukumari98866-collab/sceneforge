@@ -1,0 +1,15 @@
+{
+  "name": "sceneforge-prompt-to-video",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0"
+  }
+}
