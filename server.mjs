@@ -13,7 +13,7 @@ import { getPresetAsset, getVisualTagCatalog, listVisualPresets, matchPresetVisu
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
 const port = Number(process.env.PORT || 4189);
-const host = process.env.HOST || '127.0.0.1';
+const host = process.env.HOST || (process.env.PORT ? '0.0.0.0' : '127.0.0.1');
 const maxBodyBytes = 6_500_000;
 const maxStoryPromptCharacters = 8_000;
 const maxGeminiCallsPerStory = 2;
